@@ -1,7 +1,7 @@
 # FORM-IC-01-Loor-Mendoza-Byron-Daniel
 Investigación individual sobre la arquitectura de microservicios de la plataforma de VALORANT de Riot Games.
 
-Estado: borrador técnico incompleto. Contiene un análisis en revisión y no es una entrega terminada. Codex preparó la estructura LaTeX, las entradas bibliográficas y las instrucciones de compilación; La declaración de IA sigue pendiente de completar por el autor. No se ha localizado el encuadre mediante búsqueda por nombre en el espacio de trabajo.
+Informe en LaTeX con análisis, evidencia de lectura, referencias IEEE y declaración de IA.
 
 Principal: `informe.tex`. Compilador: pdfLaTeX; bibliografía: Biber con biblatex IEEE. Dependencias: distribución TeX (MiKTeX o TeX Live), paquetes `babel` (español), `fontenc`, `inputenc`, `cabin` (Cabin Condensed, requiere `fontaxes`), `geometry`, `graphicx`, `hyperref`, `biblatex` y `biblatex-ieee`.
 
@@ -12,11 +12,9 @@ pdflatex -interaction=nonstopmode -halt-on-error informe.tex
 pdflatex -interaction=nonstopmode -halt-on-error informe.tex
 ```
 
-Verificación bibliográfica por Codex (25 de noviembre de 2026): se cotejaron título, lista completa de autores, revista, año, volumen, número y páginas con Wiley para [Hassan, Bahsoon y Buyya (2022)](https://doi.org/10.1002/spe.3069), sobre escalabilidad y granularidad, y [Aderaldo y colaboradores (2025)](https://doi.org/10.1002/spe.3368), sobre evaluación de patrones de resiliencia. El segundo apareció en línea el 28 de agosto de 2024 y pertenece al volumen 55, número 1, de enero de 2025. Ambos están dentro del intervalo 28 de noviembre de 2021 a 28 de noviembre de 2026. Se conserva la forma de los nombres e iniciales publicada por la editorial. Esta comprobación no acredita lectura personal de Byron ni resultados específicos de Riot. Las tres entradas se muestran en la bibliografía mediante `\nocite`; el alumno deberá citar en su análisis las fuentes que realmente utilice.
+Verificación bibliográfica por Codex (25 de noviembre de 2026): se cotejaron título, lista completa de autores, revista, año, volumen, número y páginas con Wiley para [Hassan, Bahsoon y Buyya (2022)](https://doi.org/10.1002/spe.3069), sobre escalabilidad y granularidad, y [Aderaldo y colaboradores (2025)](https://doi.org/10.1002/spe.3368), sobre evaluación de patrones de resiliencia. El segundo apareció en línea el 28 de agosto de 2024 y pertenece al volumen 55, número 1, de enero de 2025. Ambos están dentro del intervalo 28 de noviembre de 2021 a 28 de noviembre de 2026. Se conserva la forma de los nombres e iniciales publicada por la editorial. Las tres referencias están citadas en el análisis. Las capturas `capturas/06-wiley-escalabilidad.png` y `capturas/07-wiley-resiliencia.png` documentan los metadatos visibles en Wiley el 28 de noviembre de 2026 y se conservan en el repositorio sin añadir páginas al PDF.
 
-Pendientes antes de entregar: contrastar guía, rúbrica, encuadre y restricciones de IA; completar la declaración de IA y comprobar la aceptación de la evidencia marcada conforme a la guía.
-
-Validación: compilación pdfLaTeX + Biber + pdfLaTeX + pdfLaTeX completada y revisión visual de todas las páginas. El borrador tiene tres páginas: carátula, una página de análisis con evidencia y una página con el apartado pendiente de declaración de IA y las referencias. Los cinco apartados, las citas, la aplicación a CLAB y el ejemplo personal de VALORANT están dentro de la página de análisis, con texto de 11 puntos. La figura muestra un fragmento destacado mediante `graphicx` con `trim` y `clip`; la captura original permanece intacta. Las cifras de 50 usuarios concurrentes y 2 segundos no se incluyen al no contar con respaldo localizado en el proyecto consultado. No se afirma que se hayan realizado pruebas de carga.
+Validación: compilación pdfLaTeX + Biber + pdfLaTeX + pdfLaTeX completada y revisión visual de todas las páginas. El PDF tiene tres páginas: carátula, una página de análisis con evidencia y una página con la declaración de IA y las referencias. Los cinco apartados, las citas, la aplicación a CLAB y el ejemplo personal de VALORANT están dentro de la página de análisis, con texto de 11 puntos. La figura muestra un fragmento destacado mediante `graphicx` con `trim` y `clip`; la captura original permanece intacta. Las cifras de 50 usuarios concurrentes y 2 segundos no se incluyen al no contar con respaldo localizado en el proyecto consultado. No se afirma que se hayan realizado pruebas de carga.
 
 Textos completos abiertos (acceso comprobado el 28 de noviembre de 2026):
 
