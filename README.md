@@ -14,6 +14,16 @@ Documento en formato IEEE de una columna, con clase `IEEEtran` y opciones `journ
 2. Análisis con cinco apartados, experiencia personal y evidencia de lectura.
 3. Declaración de IA y referencias.
 
+## VALORANT: acceso y grupo
+
+Cliente de Riot con VALORANT seleccionado y el botón **Jugar**.
+
+![Cliente de Riot con acceso a VALORANT](capturas/08-cliente-riot-valorant.png)
+
+Lobby de VALORANT con el grupo y la opción **Encontrar partida**.
+
+![Lobby y grupo de VALORANT](capturas/01-lobby-valorant.png)
+
 ## Archivos
 
 - [informe.tex](informe.tex): fuente principal del documento.
