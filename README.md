@@ -18,6 +18,11 @@ Pendientes antes de entregar: contrastar guía, rúbrica, encuadre y restriccion
 
 Validación del esqueleto: compilación pdfLaTeX + Biber + pdfLaTeX + pdfLaTeX completada. El PDF de borrador tiene seis páginas: carátula, estructura de una página sin análisis, tres páginas de evidencias y referencias. Se revisaron visualmente las páginas de evidencia. La aceptación de páginas adicionales de evidencia debe confirmarse con el docente; no se afirma cumplimiento exacto del total de páginas.
 
+Textos completos abiertos (acceso comprobado el 28 de noviembre de 2026):
+
+- Hassan, Bahsoon y Buyya, DOI `10.1002/spe.3069`: [PDF completo en University of Birmingham](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/161494106/Softw_Pract_Exp_2022_Hassan_Systematic_scalability_analysis_for_microservices_granularity_adaptation_design_decisions.pdf). El repositorio lo identifica como PDF editorial (Version of record), con licencia CC BY. Contiene 25 páginas: ficha del repositorio y 24 páginas del artículo; esta copia usa numeración 1-24. Para la lectura: sección 3.2 (catálogo y métricas), sección 5 (análisis), sección 6 (amenazas a la validez) y sección 8 (conclusiones).
+- Aderaldo y colaboradores, DOI `10.1002/spe.3368`: [manuscrito aceptado completo en Carnegie Mellon](https://acme.able.cs.cmu.edu/pubs/uploads/pdf/spe2023-resilence-bench-accepted.pdf). Contiene 21 páginas, incluidas las secciones 5.2 (método), 5.3 (resultados), 5.4 (discusión), 5.5 (amenazas a la validez) y 7 (conclusiones), además de las referencias. Coinciden título y seis autores con la publicación de Wiley; es un manuscrito previo a la maquetación definitiva, con campos editoriales provisionales, no el PDF editorial de 23 páginas. La cita conserva el año 2025, volumen 55(1), páginas 170-192 y DOI de la publicación definitiva. Para la lectura: sección 2 (patrones), sección 5 completa y sección 7. El texto íntegro está accesible sin iniciar sesión.
+
 Cierre indicado para la actividad: 28 de noviembre de 2026, 23:59 (America/Guayaquil).
 
 Capturas integradas: `capturas/01-lobby-valorant.png` (interfaz del juego), `capturas/02-articulo-servicios.png` (servicios) y `capturas/03-articulo-antecedente.png` (antecedente). Las dos últimas muestran el artículo oficial traducido por el navegador y fragmentos seleccionados en rojo.
