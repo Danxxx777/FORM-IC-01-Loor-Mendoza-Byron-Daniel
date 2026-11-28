@@ -1,14 +1,11 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[journal,onecolumn,10pt,a4paper]{IEEEtran}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish]{babel}
-\usepackage[sfdefault,condensed]{cabin}
-\usepackage[margin=2cm]{geometry}
 \usepackage{graphicx}
 \usepackage[hidelinks]{hyperref}
 \usepackage[backend=biber,style=ieee]{biblatex}
 \addbibresource{referencias.bib}
-\setlength{\parindent}{0pt}
 \begin{document}
 \pagenumbering{roman}
 \begin{titlepage}
@@ -22,37 +19,35 @@
 
 \end{titlepage}
 \pagenumbering{arabic}
-\setlength{\parskip}{3pt}
-\textbf{1. Empresa, sistema y escala}
+\section{Empresa, sistema y escala}
 
 Analizo VALORANT, de Riot Games. Su plataforma es un conjunto de más de 30 microservicios (grupos, matchmaking, tienda, resultados), separado del game server, que ejecuta cada partida. Según Riot (2020), la plataforma se probó con dos millones de jugadores simulados concurrentes en un shard de prueba, no con usuarios reales~\cite{gunning2020valorant}.
 
-\textbf{2. Por qué microservicios}
+\section{Por qué microservicios}
 
 Riot aprendió del monolito inicial de League of Legends: un bug en un subsistema podía tumbar toda la plataforma y no se podía escalar ni desplegar cada parte por separado. VALORANT nació con microservicios para evitarlo; no fue una migración desde un monolito~\cite{gunning2020valorant}.
 
-\textbf{3. Beneficios}
+\section{Beneficios}
 
 Las ventajas de diseño son escalar cada servicio según su carga, aislar datos y reducir el impacto de fallos, y probar y desplegar cada servicio por separado. Lo que Riot midió es que la prueba de 2 millones de jugadores simulados pasó; también reportó que el lanzamiento fue estable, salvo un problema menor en parties y matchmaking. El artículo no compara cifras con un monolito~\cite{gunning2020valorant}.
 
-\textbf{4. Desafíos y soluciones}
+\section{Desafíos y soluciones}
 
 Probar cada servicio aislado no basta, porque una acción del jugador encadena varios servicios. Riot creó jugadores simulados y servidores de partida falsos, subió la carga por etapas y aprobó cada prueba solo si todas las métricas se mantenían en rango. En bases de datos, repartió los datos por servicio y por jugador (64 tablas por hash), a costa de no poder usar una sola transacción atómica para actualizar datos repartidos entre servicios~\cite{gunning2020valorant}.
 
 Hassan et al. ayudan a leer esa decisión: dividir o fusionar servicios depende de varias dimensiones, como los datos compartidos y los usuarios~\cite{hassan2022scalability}. Aderaldo et al. muestran que el comportamiento ante fallos se evalúa aparte: en su estudio controlado, Retry y Circuit Breaker casi no afectan el tiempo del cliente hasta cerca del 40\,\% de fallos, bajo las configuraciones y cargas estudiadas~\cite{aderaldo2025resiliency}. El artículo de Riot describe pruebas de carga; no documenta el uso de esos patrones~\cite{gunning2020valorant}.
 
-\textbf{5. Aplicación a mi PFC y experiencia personal}
+\section{Aplicación a mi PFC y experiencia personal}
 
 En mi PFC, CLAB (gestión de laboratorios informáticos de la UTEQ), aplicaría pruebas de carga con usuarios simulados. No dividiría las operaciones de reserva en microservicios con bases separadas: las reservas dependen de transacciones atómicas. La base actual tiene dos servicios de consulta y conserva el backend original; esto no obliga a repartir las escrituras entre bases independientes.
 
 Bueno, al ingresar al cliente de Riot, busco VALORANT y le damos jugar para lanzar el juego. Una vez carga, ya pertenezco a un grupo individual. Puedo acceder a otro grupo por invitación de amigo o por un código compartido externamente por WhatsApp o Discord. Selecciono competitivo y comienzo el matchmaking al darle jugar. En mi experiencia, toma sus minutos encontrar partida. Riot documenta que el servicio de grupos consulta si los rangos permiten jugar juntos y luego solicita entrar a la cola; eso no permite atribuir toda mi espera a validar rangos~\cite{gunning2020valorant}.
 
 \begin{center}
-\includegraphics[width=0.85\linewidth,trim=303.75bp 234bp 636bp 453.75bp,clip]{capturas/05-antecedente-marcado.png}\\[-1pt]
+\includegraphics[width=0.72\linewidth,trim=303.75bp 234bp 636bp 453.75bp,clip]{capturas/05-antecedente-marcado.png}\\[-1pt]
 {\footnotesize Fragmento destacado del artículo de Riot, traducido por el navegador~\cite{gunning2020valorant}.}
 \end{center}
 \clearpage
-\setlength{\parskip}{0pt}
 \section*{Declaración de IA}
 Utilicé OpenAI Codex, con el modelo GPT-6.1 Sol en modo Ligero, como apoyo para integrar y reestructurar los borradores que había redactado, mejorar la organización de los apartados y corregir errores ortográficos y de puntuación. También lo empleé para aclarar dudas conceptuales surgidas durante la lectura y redacción, especialmente sobre smurfing y matchmaking, y distinguir mi experiencia como jugador de las explicaciones técnicas documentadas en las fuentes.
 \nocite{gunning2020valorant,hassan2022scalability,aderaldo2025resiliency}

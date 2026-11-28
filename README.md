@@ -1,9 +1,9 @@
 # FORM-IC-01-Loor-Mendoza-Byron-Daniel
 Investigación individual sobre la arquitectura de microservicios de la plataforma de VALORANT de Riot Games.
 
-Informe en LaTeX con análisis, evidencia de lectura, referencias IEEE y declaración de IA.
+Informe en LaTeX con clase `IEEEtran` y opciones `journal,onecolumn,10pt,a4paper`: una columna en todas las páginas, con análisis, evidencia de lectura, referencias IEEE y declaración de IA. Se conserva una portada identificativa separada.
 
-Principal: `informe.tex`. Compilador: pdfLaTeX; bibliografía: Biber con biblatex IEEE. Dependencias: distribución TeX (MiKTeX o TeX Live), paquetes `babel` (español), `fontenc`, `inputenc`, `cabin` (Cabin Condensed, requiere `fontaxes`), `geometry`, `graphicx`, `hyperref`, `biblatex` y `biblatex-ieee`.
+Principal: `informe.tex`. Compilador: pdfLaTeX; bibliografía: Biber con biblatex IEEE. Dependencias: distribución TeX (MiKTeX o TeX Live), paquetes `babel` (español), `fontenc`, `inputenc`, `IEEEtran`, `graphicx`, `hyperref`, `biblatex` y `biblatex-ieee`.
 
 ```powershell
 pdflatex -interaction=nonstopmode -halt-on-error informe.tex
@@ -14,7 +14,7 @@ pdflatex -interaction=nonstopmode -halt-on-error informe.tex
 
 Verificación bibliográfica por Codex (25 de noviembre de 2026): se cotejaron título, lista completa de autores, revista, año, volumen, número y páginas con Wiley para [Hassan, Bahsoon y Buyya (2022)](https://doi.org/10.1002/spe.3069), sobre escalabilidad y granularidad, y [Aderaldo y colaboradores (2025)](https://doi.org/10.1002/spe.3368), sobre evaluación de patrones de resiliencia. El segundo apareció en línea el 28 de agosto de 2024 y pertenece al volumen 55, número 1, de enero de 2025. Ambos están dentro del intervalo 28 de noviembre de 2021 a 28 de noviembre de 2026. Se conserva la forma de los nombres e iniciales publicada por la editorial. Las tres referencias están citadas en el análisis. Las capturas `capturas/06-wiley-escalabilidad.png` y `capturas/07-wiley-resiliencia.png` documentan los metadatos visibles en Wiley el 28 de noviembre de 2026 y se conservan en el repositorio sin añadir páginas al PDF.
 
-Validación: compilación pdfLaTeX + Biber + pdfLaTeX + pdfLaTeX completada y revisión visual de todas las páginas. El PDF tiene tres páginas: carátula, una página de análisis con evidencia y una página con la declaración de IA y las referencias. Los cinco apartados, las citas, la aplicación a CLAB y el ejemplo personal de VALORANT están dentro de la página de análisis, con texto de 11 puntos. La figura muestra un fragmento destacado mediante `graphicx` con `trim` y `clip`; la captura original permanece intacta. Las cifras de 50 usuarios concurrentes y 2 segundos no se incluyen al no contar con respaldo localizado en el proyecto consultado. No se afirma que se hayan realizado pruebas de carga.
+Validación: compilación pdfLaTeX + Biber + pdfLaTeX + pdfLaTeX completada y revisión visual de todas las páginas. El PDF tiene tres páginas: carátula, una página de análisis con evidencia y una página con la declaración de IA y las referencias. Los cinco apartados, las citas, la aplicación a CLAB y el ejemplo personal de VALORANT están dentro de la página de análisis, con texto de 10 puntos y la tipografía de IEEEtran. La figura muestra un fragmento destacado mediante `graphicx` con `trim` y `clip`; la captura original permanece intacta. Las cifras de 50 usuarios concurrentes y 2 segundos no se incluyen al no contar con respaldo localizado en el proyecto consultado. No se afirma que se hayan realizado pruebas de carga.
 
 Textos completos abiertos (acceso comprobado el 28 de noviembre de 2026):
 
